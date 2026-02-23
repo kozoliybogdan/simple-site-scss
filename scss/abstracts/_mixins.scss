@@ -1,0 +1,37 @@
+@use 'variables' as v;
+@use "sass:map";
+
+// Flex helpers
+@mixin flex-center($direction: row, $gap: null) {
+  display: flex;
+  flex-direction: $direction;
+  justify-content: center;
+  align-items: center;
+  @if $gap != null {
+    gap: $gap;
+  }
+}
+
+// Button
+// NOTE: We avoid the deprecated Sass if() function by using default values.
+@mixin button(
+  $bg: map.get(v.$colors, primary),
+  $color: map.get(v.$colors, white)
+) {
+  background-color: $bg;
+  color: $color;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+
+// Media query helper: @include respond(mobile) { ... }
+@mixin respond($bp) {
+  $value: map.get(v.$breakpoints, $bp);
+  @if $value == null {
+    @error "Unknown breakpoint: #{$bp}. Use one of: #{map.keys(v.$breakpoints)}";
+  }
+  @media (max-width: $value) {
+    @content;
+  }
+}

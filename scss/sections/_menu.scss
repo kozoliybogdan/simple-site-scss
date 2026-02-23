@@ -1,0 +1,28 @@
+@use '../abstracts' as *;
+@use "sass:map";
+
+.menu {
+  padding-top: map.get($spacing, header-top);
+  padding-bottom: map.get($spacing, header-bottom);
+
+  &__items {
+    display: flex;
+    gap: $gap-base;
+  }
+
+  &__item {
+    letter-spacing: 10%;
+    color: map.get($colors, link);
+  }
+
+  @include respond(small) {
+    padding-top: 60px;
+    padding-bottom: 60px;
+
+    &__items {
+      flex-direction: column;
+      gap: 20px;
+      align-items: center;
+    }
+  }
+}

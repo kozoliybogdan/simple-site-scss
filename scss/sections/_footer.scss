@@ -1,0 +1,42 @@
+@use '../abstracts' as *;
+@use "sass:map";
+
+.footer {
+  padding: 50px 0;
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    color: map.get($colors, white);
+  }
+
+  &__title {
+    color: map.get($colors, white);
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 100%;
+    padding-bottom: 20px;
+
+    @include respond(tablet) {
+      font-size: 18px;
+    }
+
+    @include respond(small) {
+      font-size: 16px;
+    }
+  }
+
+  &__copyright {
+    font-size: 13px;
+    font-weight: 400;
+    height: 12px;
+
+    @include respond(small) {
+      font-size: 12px;
+    }
+  }
+
+  @include respond(mobile) {
+    padding: 40px 0;
+  }
+}

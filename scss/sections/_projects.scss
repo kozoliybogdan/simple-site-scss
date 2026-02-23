@@ -1,0 +1,89 @@
+@use '../abstracts' as *;
+@use "sass:map";
+
+.projects {
+  display: flex;
+  padding: map.get($spacing, section-y) 0;
+
+  &__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: $gap-base;
+
+    @include respond(tablet) {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    @include respond(mobile) {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+  }
+
+  &__object {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: map.get($colors, white);
+
+    @include respond(small) {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    @include respond(tiny) {
+      gap: 10px;
+    }
+  }
+
+  &__icon {
+    width: 50px;
+    height: 50px;
+
+    @include respond(tiny) {
+      width: 40px;
+      height: 40px;
+    }
+  }
+
+  &__title {
+    color: map.get($colors, white);
+    font-size: 21px;
+    font-weight: 500;
+    margin: 0;
+
+    @include respond(tablet) {
+      font-size: 20px;
+    }
+
+    @include respond(small) {
+      font-size: 18px;
+    }
+  }
+
+  &__text {
+    margin: 0;
+    font-size: $font-size-base;
+    font-weight: 400;
+
+    @include respond(tablet) {
+      font-size: 15px;
+    }
+
+    @include respond(small) {
+      font-size: 14px;
+    }
+  }
+
+  @include respond(mobile) {
+    padding: 80px 0;
+  }
+
+  @include respond(small) {
+    padding: 60px 0;
+  }
+}

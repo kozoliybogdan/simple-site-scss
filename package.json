@@ -1,0 +1,12 @@
+{
+  "name": "simple-site-scss",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:css": "sass scss/styles.scss styles/styles.css --style=expanded --source-map",
+    "watch:css": "sass --watch scss/styles.scss:styles/styles.css --style=expanded --source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.77.8"
+  }
+}

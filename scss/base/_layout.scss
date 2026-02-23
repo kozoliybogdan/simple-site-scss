@@ -1,0 +1,36 @@
+@use '../abstracts' as *;
+@use "sass:map";
+
+.container {
+  background-color: map.get($colors, secondary);
+}
+
+.content {
+  max-width: $container-max;
+  width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+
+  @include respond(tablet) {
+    width: 90%;
+  }
+
+  @include respond(mobile) {
+    width: 90%;
+  }
+}
+
+// Section background overrides
+header.container,
+.way-of-work.container .design-layout.container {
+  background-color: map.get($colors, secondary);
+}
+
+.about-me.container {
+  background-color: map.get($colors, light);
+}
+
+.projects.container,
+footer.container {
+  background-color: map.get($colors, primary);
+}

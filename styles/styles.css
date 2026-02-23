@@ -1,0 +1,408 @@
+body {
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 164%;
+  color: #727272;
+}
+
+a {
+  font: inherit;
+  color: #000000;
+  text-decoration: none;
+}
+a:hover {
+  color: #34547A;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #000000;
+}
+
+.container {
+  background-color: #eeeff1;
+}
+
+.content {
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+@media (max-width: 1024px) {
+  .content {
+    width: 90%;
+  }
+}
+@media (max-width: 768px) {
+  .content {
+    width: 90%;
+  }
+}
+
+header.container,
+.way-of-work.container .design-layout.container {
+  background-color: #eeeff1;
+}
+
+.about-me.container {
+  background-color: #f9f9f9;
+}
+
+.projects.container,
+footer.container {
+  background-color: #34547A;
+}
+
+.menu {
+  padding-top: 79px;
+  padding-bottom: 81px;
+}
+.menu__items {
+  display: flex;
+  gap: 45px;
+}
+.menu__item {
+  letter-spacing: 10%;
+  color: #000000;
+}
+@media (max-width: 576px) {
+  .menu {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+  .menu__items {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+}
+
+.design-layout {
+  padding-top: 81px;
+  padding-bottom: 141px;
+}
+.design-layout__title {
+  font-weight: 500;
+  font-size: 48px;
+  margin-bottom: 60px;
+  color: #000000;
+}
+@media (max-width: 1024px) {
+  .design-layout__title {
+    font-size: 42px;
+  }
+}
+@media (max-width: 576px) {
+  .design-layout__title {
+    font-size: 30px;
+    text-align: center;
+  }
+}
+@media (max-width: 375px) {
+  .design-layout__title {
+    font-size: 28px;
+  }
+}
+.design-layout__text {
+  width: 540px;
+  padding-bottom: 65px;
+}
+@media (max-width: 768px) {
+  .design-layout__text {
+    width: 100%;
+  }
+}
+.design-layout__cta {
+  letter-spacing: 1.6px;
+  padding: 24.5px 51px;
+  font-size: 16px;
+  line-height: 1;
+  background-color: #34547A;
+  color: #ffffff;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+@media (max-width: 576px) {
+  .design-layout__cta {
+    width: 100%;
+    padding: 16px;
+  }
+}
+@media (max-width: 375px) {
+  .design-layout__cta {
+    padding: 14px;
+    font-size: 14px;
+  }
+}
+@media (max-width: 768px) {
+  .design-layout {
+    padding: 60px 0;
+  }
+}
+@media (max-width: 576px) {
+  .design-layout {
+    padding: 40px 0;
+  }
+}
+
+.about-me {
+  padding-top: 56px;
+}
+.about-me__title {
+  display: flex;
+  justify-content: center;
+  font-weight: 500;
+  font-size: 32px;
+  color: #000000;
+  padding-bottom: 50px;
+  line-height: 100%;
+}
+@media (max-width: 1024px) {
+  .about-me__title {
+    font-size: 28px;
+    text-align: center;
+  }
+}
+@media (max-width: 576px) {
+  .about-me__title {
+    font-size: 22px;
+  }
+}
+@media (max-width: 375px) {
+  .about-me__title {
+    font-size: 24px;
+  }
+}
+.about-me__text {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  width: 540px;
+  font-size: 16px;
+  padding-bottom: 100px;
+}
+@media (max-width: 1024px) {
+  .about-me__text {
+    font-size: 15px;
+    text-align: center;
+  }
+}
+@media (max-width: 768px) {
+  .about-me__text {
+    width: 100%;
+    padding: 0 10px 80px;
+  }
+}
+@media (max-width: 768px) {
+  .about-me {
+    padding-top: 40px;
+  }
+}
+
+.projects {
+  display: flex;
+  padding: 100px 0;
+}
+.projects__wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 45px;
+}
+@media (max-width: 1024px) {
+  .projects__wrapper {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+}
+@media (max-width: 768px) {
+  .projects__wrapper {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+}
+.projects__object {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: #ffffff;
+}
+@media (max-width: 576px) {
+  .projects__object {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+@media (max-width: 375px) {
+  .projects__object {
+    gap: 10px;
+  }
+}
+.projects__icon {
+  width: 50px;
+  height: 50px;
+}
+@media (max-width: 375px) {
+  .projects__icon {
+    width: 40px;
+    height: 40px;
+  }
+}
+.projects__title {
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 500;
+  margin: 0;
+}
+@media (max-width: 1024px) {
+  .projects__title {
+    font-size: 20px;
+  }
+}
+@media (max-width: 576px) {
+  .projects__title {
+    font-size: 18px;
+  }
+}
+.projects__text {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 400;
+}
+@media (max-width: 1024px) {
+  .projects__text {
+    font-size: 15px;
+  }
+}
+@media (max-width: 576px) {
+  .projects__text {
+    font-size: 14px;
+  }
+}
+@media (max-width: 768px) {
+  .projects {
+    padding: 80px 0;
+  }
+}
+@media (max-width: 576px) {
+  .projects {
+    padding: 60px 0;
+  }
+}
+
+.way-of-work {
+  padding: 100px 0;
+}
+.way-of-work__wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.way-of-work__title {
+  font-weight: 500;
+  font-size: 32px;
+  color: #000000;
+  padding-bottom: 50px;
+  line-height: 100%;
+}
+@media (max-width: 1024px) {
+  .way-of-work__title {
+    font-size: 28px;
+    text-align: center;
+  }
+}
+@media (max-width: 576px) {
+  .way-of-work__title {
+    font-size: 22px;
+  }
+}
+@media (max-width: 375px) {
+  .way-of-work__title {
+    font-size: 24px;
+  }
+}
+.way-of-work__text {
+  max-width: 540px;
+  font-size: 16px;
+  font-weight: 400;
+  padding-bottom: 57px;
+}
+@media (max-width: 1024px) {
+  .way-of-work__text {
+    font-size: 15px;
+    text-align: center;
+  }
+}
+@media (max-width: 375px) {
+  .way-of-work__text {
+    padding: 0 10px 40px;
+  }
+}
+.way-of-work__image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+@media (max-width: 768px) {
+  .way-of-work {
+    padding: 80px 0;
+  }
+}
+@media (max-width: 576px) {
+  .way-of-work {
+    padding: 60px 0;
+  }
+}
+
+.footer {
+  padding: 50px 0;
+}
+.footer__text {
+  display: flex;
+  flex-direction: column;
+  color: #ffffff;
+}
+.footer__title {
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 100%;
+  padding-bottom: 20px;
+}
+@media (max-width: 1024px) {
+  .footer__title {
+    font-size: 18px;
+  }
+}
+@media (max-width: 576px) {
+  .footer__title {
+    font-size: 16px;
+  }
+}
+.footer__copyright {
+  font-size: 13px;
+  font-weight: 400;
+  height: 12px;
+}
+@media (max-width: 576px) {
+  .footer__copyright {
+    font-size: 12px;
+  }
+}
+@media (max-width: 768px) {
+  .footer {
+    padding: 40px 0;
+  }
+}
+
+/*# sourceMappingURL=styles.css.map */

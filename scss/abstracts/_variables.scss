@@ -1,0 +1,29 @@
+$colors: (
+  primary: #34547A,
+  secondary: #eeeff1,
+  light: #f9f9f9,
+  text: #727272,
+  heading: #000000,
+  link: #000000,
+  white: #ffffff,
+);
+
+$font-family-base: 'Roboto', sans-serif;
+$font-size-base: 16px;
+$line-height-base: 164%;
+
+$container-max: 1100px;
+$gap-base: 45px;
+
+$spacing: (
+  header-top: 79px,
+  header-bottom: 81px,
+  section-y: 100px,
+);
+
+$breakpoints: (
+  tablet: 1024px,
+  mobile: 768px,
+  small: 576px,
+  tiny: 375px,
+);
